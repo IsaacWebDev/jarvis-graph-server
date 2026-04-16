@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: jarvis-graph-server
+    env: python
+    region: frankfurt
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: python jarvis-graph-server.py
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false
+      - key: PYTHON_VERSION
+        value: 3.12.0

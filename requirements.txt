@@ -1,0 +1,4 @@
+websockets==12.0
+networkx==3.2.1
+anthropic==0.21.3
+aiohttp==3.9.3
